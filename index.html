@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio GitHub automatisé</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mon Portfolio GitHub</h1>
+        <p>Découvrez automatiquement les projets d'un développeur</p>
+    </header>
+
+    <main>
+
+        <section class="recherche">
+            <h2>Rechercher un développeur</h2>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Entrez le nom GitHub"
+            >
+
+            <button id="searchBtn">Rechercher</button>
+        </section>
+
+        <section class="filtres">
+            <h2>Filtrer les projets</h2>
+
+            <select id="languageFilter">
+                <option value="">Tous les langages</option>
+            </select>
+        </section>
+
+        <section class="statistiques">
+            <h2>Statistiques</h2>
+
+            <p>Total des dépôts : <span id="totalRepos">0</span></p>
+        </section>
+
+        <section class="resultats">
+            <h2>Mes projets GitHub</h2>
+
+            <p id="loading"></p>
+            <p id="error"></p>
+
+            <div id="repositories" class="repositories"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TP 06 - Portfolio GitHub automatisé | ENASTIC - FRA1511</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
