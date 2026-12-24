@@ -115,10 +115,16 @@ Le site permet de rechercher les dépôts publics de différents utilisateurs Gi
 6. Consulter les dépôts et utiliser le filtre par langage.
 
 Une connexion Internet est nécessaire pour récupérer les dépôts depuis l'API GitHub.
-
 ## 9. Auteur
+
 
 Projet réalisé dans le cadre du TP06 - Portfolio GitHub automatisé.
 
-**Établissement :** ENASTIC  
-**Matière :** FRA1511 - Architecture et Développement d'API REST
+
+**Nom et prénom :** MAHAMAT MORÉ TIDIBIR  
+**Université :** ENASTIC – Antenne d'Amdjarass  
+**Filière :** Développement des Applications Web et Mobiles (DAWM)  
+**Niveau :** Licence 3  
+**Année universitaire :** 2026–2027  
+**Matière :** FRA1511 – Architecture et Développement d'API REST  
+**Projet :** TP06 – Portfolio GitHub automatisé
