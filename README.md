@@ -1,4 +1,8 @@
+	
 # TP06 - Portfolio GitHub automatisé
+
+**FRA1511 - Architecture et Développement d'API REST**  
+**ENASTIC**
 
 ## 1. Présentation du projet
 
@@ -22,6 +26,7 @@ L'application utilise l'API REST GitHub pour récupérer automatiquement les inf
 - GitHub REST API : accès aux dépôts publics.
 - Postman : tests des requêtes API.
 - Python 3 : simulation d'une erreur HTTP 500.
+- GitHub Pages : hébergement du portfolio.
 
 ## 4. Fonctionnement
 
@@ -29,7 +34,7 @@ L'utilisateur saisit son nom d'utilisateur GitHub dans le formulaire.
 
 L'application envoie une requête GET à l'API GitHub :
 
-https://api.github.com/users/{username}/repos?per_page=100&sort=updated
+`https://api.github.com/users/{username}/repos?per_page=100&sort=updated`
 
 Les dépôts récupérés sont affichés automatiquement avec :
 
@@ -43,6 +48,7 @@ L'utilisateur peut également filtrer les dépôts selon leur langage.
 
 ## 5. Structure du projet
 
+```text
 TP06-Portfolio-GitHub/
 │
 ├── index.html
@@ -50,8 +56,14 @@ TP06-Portfolio-GitHub/
 ├── script.js
 ├── README.md
 │
+├── captures/
+│   ├── Test_01_GET_200_OK.png.png
+│   ├── Test_02_GET_404_Not_Found.png.png
+│   └── test-500.png.png
+│
 └── test-api/
     └── server.py
+```
 
 ## 6. Tests réalisés avec Postman
 
@@ -59,7 +71,7 @@ Trois tests HTTP ont été réalisés.
 
 ### Test 1 : GET - 200 OK
 
-Récupération des dépôts publics de l'utilisateur octocat.
+Récupération des dépôts publics de l'utilisateur `octocat`.
 
 Résultat attendu : 200 OK.
 
@@ -75,26 +87,38 @@ Simulation d'une erreur interne avec un serveur local Python.
 
 Adresse utilisée :
 
-http://localhost:8000/erreur-500
+`http://localhost:8000/erreur-500`
 
 Résultat attendu : 500 Internal Server Error.
 
-Remarque : cette erreur 500 est simulée localement. Elle ne provient pas directement de GitHub.
+**Remarque :** cette erreur 500 est simulée localement. Elle ne provient pas directement de GitHub.
 
-## 7. Installation et utilisation
+Les captures des trois tests sont disponibles dans le dossier `captures/`.
+
+## 7. Déploiement en ligne
+
+Le portfolio est hébergé gratuitement avec GitHub Pages.
+
+**Lien du portfolio :**
+
+https://tidibir1012-maker.github.io/TP06-Portfolio-GitHub/
+
+Le site permet de rechercher les dépôts publics de différents utilisateurs GitHub directement depuis un navigateur.
+
+## 8. Installation et utilisation
 
 1. Télécharger ou cloner le projet.
-2. Ouvrir le dossier TP06-Portfolio-GitHub.
-3. Ouvrir le fichier index.html dans un navigateur.
+2. Ouvrir le dossier `TP06-Portfolio-GitHub`.
+3. Ouvrir le fichier `index.html` dans un navigateur.
 4. Saisir un nom d'utilisateur GitHub.
 5. Cliquer sur le bouton de recherche.
 6. Consulter les dépôts et utiliser le filtre par langage.
 
 Une connexion Internet est nécessaire pour récupérer les dépôts depuis l'API GitHub.
 
-## 8. Auteur
+## 9. Auteur
 
 Projet réalisé dans le cadre du TP06 - Portfolio GitHub automatisé.
 
-FRA1511 - Architecture et Développement d'API REST.
-ENASTIC.
+**Établissement :** ENASTIC  
+**Matière :** FRA1511 - Architecture et Développement d'API REST
